@@ -174,7 +174,7 @@ export default function Footer() {
     {" "}
                     <span>Phone:</span>
     {" "}
-                    <a href="tel:+91 9818031375">{" +91 9818031375 "}</a>
+                    <a href="tel:+91 8976206667">{" +91 8976206667 "}</a>
     {" "}
                   </li>
     {" "}
@@ -182,7 +182,7 @@ export default function Footer() {
     {" "}
                     <span>E-mail:</span>
     {" "}
-                    <a href="mailto:support@upitcollege.com">{" support@upitcollege.com "}</a>
+                    <a href="mailto:upitcollege@gmail.com">{" upitcollege@gmail.com "}</a>
     {" "}
                   </li>
     {" "}
@@ -190,7 +190,7 @@ export default function Footer() {
     {" "}
                     <span>Address:</span>
     {" "}
-                    <a href="https://www.google.com/maps/search/?api=1&query=UPIT+Education%2C+A+1278%2C+Mayur+Vihar%2C+Phase-III%2C+Delhi-110096." target="_blank" rel="noopener noreferrer">{" A 1278, Mayur Vihar, Phase-III, Delhi-110096. "}</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=UPIT+Education%2C+Noida%2C+Delhi" target="_blank" rel="noopener noreferrer">{" Noida, Delhi "}</a>
     {" "}
                   </li>
     {" "}

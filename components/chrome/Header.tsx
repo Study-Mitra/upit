@@ -26,20 +26,20 @@ export default function Header() {
                       {" "}
                       <li>
                         {" "}
-                        <a href="tel:+91 8796216667">
+                        <a href="tel:+91 8976206667">
                           {" "}
                           <i className="feather-phone"></i>
-                          {" +91 8796216667 "}
+                          {" +91 8976206667 "}
                         </a>
                         {" "}
                       </li>
                       {" "}
                       <li>
                         {" "}
-                        <a href="mailto:support@upitcollege.com">
+                        <a href="mailto:upitcollege@gmail.com">
                           {" "}
                           <i className="feather-mail"></i>
-                          {" support@upitcollege.com "}
+                          {" upitcollege@gmail.com "}
                         </a>
                         {" "}
                       </li>
@@ -49,7 +49,7 @@ export default function Header() {
                         <a href="#">
                           {" "}
                           <i className="feather-map-pin"></i>
-                          {" A 1278, Mayur Vihar, Phase-III, Delhi-110096. "}
+                          {" Noida, Delhi "}
                         </a>
                         {" "}
                       </li>

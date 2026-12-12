@@ -52,20 +52,20 @@ export default function MobileMenu() {
     {" "}
             <li>
     {" "}
-              <a href="mailto:support@upitcollege.com">
+              <a href="mailto:upitcollege@gmail.com">
     {" "}
                 <i className="feather-mail"></i>
-    {" support@upitcollege.com "}
+    {" upitcollege@gmail.com "}
               </a>
     {" "}
             </li>
     {" "}
             <li>
     {" "}
-              <a href="tel:+91 9818031375">
+              <a href="tel:+91 8976206667">
     {" "}
                 <i className="feather-phone"></i>
-    {" +91 9818031375 "}
+    {" +91 8976206667 "}
               </a>
     {" "}
             </li>

@@ -62,10 +62,10 @@ export default function MobileMenu() {
     {" "}
             <li>
     {" "}
-              <a href="tel:+91 8976206667">
+              <a href="tel:+91 8796206667">
     {" "}
                 <i className="feather-phone"></i>
-    {" +91 8976206667 "}
+    {" +91 8796206667 "}
               </a>
     {" "}
             </li>

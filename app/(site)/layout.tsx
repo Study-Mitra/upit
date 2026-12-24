@@ -43,7 +43,7 @@ const JSONLD_ORGANIZATION = {
   logo: 'https://upitcollege.com/new-assets/img/upit_logo.png',
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+91 8976206667',
+    telephone: '+91 8796206667',
     contactType: 'customer service',
     email: 'upitcollege@gmail.com',
   },

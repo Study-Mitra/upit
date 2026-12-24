@@ -174,7 +174,7 @@ export default function Footer() {
     {" "}
                     <span>Phone:</span>
     {" "}
-                    <a href="tel:+91 8976206667">{" +91 8976206667 "}</a>
+                    <a href="tel:+91 8796206667">{" +91 8796206667 "}</a>
     {" "}
                   </li>
     {" "}

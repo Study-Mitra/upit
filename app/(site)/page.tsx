@@ -1,5 +1,6 @@
 import HomeContent from '@/components/pages/HomeContent';
 import { getActiveTestimonials } from '@/lib/models/testimonials';
+import { getActiveFaqs } from '@/lib/models/faqs';
 
 /**
  * The imported title repeated the brand suffix twice. That was kept originally so
@@ -20,6 +21,6 @@ export const metadata = {
 };
 
 export default async function HomePage() {
-  const testimonials = await getActiveTestimonials();
-  return <HomeContent testimonials={testimonials} />;
+  const [testimonials, faqs] = await Promise.all([getActiveTestimonials(), getActiveFaqs()]);
+  return <HomeContent testimonials={testimonials} faqs={faqs} />;
 }

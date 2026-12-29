@@ -8,12 +8,14 @@
  *   fidelity baseline for scripts/html-diff.mjs, so it deliberately still holds
  *   the live filenames; only this component is changed. Expect the homepage to
  *   fail the banner region of the visual diff as a result.
- *   The testimonial cards render from the `testimonials` collection via the prop below.
+ *   The testimonial cards and FAQ items render from the `testimonials` and `faqs` collections via the props below.
  */
 import TestimonialCard from '@/components/templates/TestimonialCard';
+import FaqItem from '@/components/templates/FaqItem';
 import type { Testimonial } from '@/lib/models/testimonials';
+import type { Faq } from '@/lib/models/faqs';
 
-export default function HomeContent({ testimonials }: { testimonials: Testimonial[] }) {
+export default function HomeContent({ testimonials, faqs }: { testimonials: Testimonial[]; faqs: Faq[] }) {
   return (
     <>
       <main className="main">
@@ -3904,6 +3906,7 @@ export default function HomeContent({ testimonials }: { testimonials: Testimonia
       {" "}
       {/* Start Accordion Area */}
       {" "}
+        {faqs.length > 0 ? (
         <div className="rbt-accordion-area accordion-style-1 mb--30 bg-color-white pt--30">
       {" "}
           <div className="container">
@@ -3930,86 +3933,9 @@ export default function HomeContent({ testimonials }: { testimonials: Testimonia
       {" "}
                   <div className="accordion" id="accordionExamplec3">
       {" "}
-                    <div className="accordion-item card">
-      {" "}
-      {/* Question */}
-      {" "}
-                      <h2 className="accordion-header card-header" id="heading4">
-      {" "}
-                        <button className="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="true" aria-controls="collapse4">{" What is the fee structure? "}</button>
-      {" "}
-                      </h2>
-      {" "}
-      {/* Answer */}
-      {" "}
-                      <div id="collapse4" className="accordion-collapse collapse  show " aria-labelledby="heading4" data-bs-parent="#accordionExamplec3">
-      {" "}
-                        <div className="accordion-body card-body">
-      {" "}
-                          <p>
-      Fees vary depending on the program, campus, and category of admission. Students should check the latest fee details for their specific course.
-                            <meta charSet="utf-8" />
-                          </p>
-      {" "}
-                        </div>
-      {" "}
-                      </div>
-      {" "}
-                    </div>
-      {" "}
-                    <div className="accordion-item card">
-      {" "}
-      {/* Question */}
-      {" "}
-                      <h2 className="accordion-header card-header" id="heading3">
-      {" "}
-                        <button className="accordion-button  collapsed " type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">{" How can I apply for admission to UPIT? "}</button>
-      {" "}
-                      </h2>
-      {" "}
-      {/* Answer */}
-      {" "}
-                      <div id="collapse3" className="accordion-collapse collapse " aria-labelledby="heading3" data-bs-parent="#accordionExamplec3">
-      {" "}
-                        <div className="accordion-body card-body">
-      {" "}
-                          <p>
-      Applications are generally submitted online through the university's official admission portal.
-                            <meta charSet="utf-8" />
-                          </p>
-      {" "}
-                        </div>
-      {" "}
-                      </div>
-      {" "}
-                    </div>
-      {" "}
-                    <div className="accordion-item card">
-      {" "}
-      {/* Question */}
-      {" "}
-                      <h2 className="accordion-header card-header" id="heading2">
-      {" "}
-                        <button className="accordion-button  collapsed " type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">{" What courses are offered at UPIT? "}</button>
-      {" "}
-                      </h2>
-      {" "}
-      {/* Answer */}
-      {" "}
-                      <div id="collapse2" className="accordion-collapse collapse " aria-labelledby="heading2" data-bs-parent="#accordionExamplec3">
-      {" "}
-                        <div className="accordion-body card-body">
-      {" "}
-                          <p>
-      UPIT offers undergraduate, postgraduate, and doctoral programs in engineering, management, medicine, science, law, humanities, and other disciplin
-                            <meta charSet="utf-8" />
-                          </p>
-      {" "}
-                        </div>
-      {" "}
-                      </div>
-      {" "}
-                    </div>
+                    {faqs.map((f, i) => (
+                      <FaqItem key={f.id} faq={f} index={i} parentId="accordionExamplec3" />
+                    ))}
       {" "}
                   </div>
       {" "}
@@ -4022,6 +3948,7 @@ export default function HomeContent({ testimonials }: { testimonials: Testimonia
           </div>
       {" "}
         </div>
+        ) : null}
       {" "}
       {/* End Accordion Area */}
       {" "}

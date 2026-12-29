@@ -1,5 +1,6 @@
 import { getDb } from '@/lib/mongodb';
 import { ObjectId, type Db } from 'mongodb';
+import { seedOnce } from '@/lib/models/seed-once';
 
 export type Testimonial = {
   id: string;
@@ -40,14 +41,8 @@ const DEFAULT_TESTIMONIALS: TestimonialInput[] = (
   active,
 }));
 
-// Runs once per database: the flag stops deleted defaults from coming back.
-async function seedDefaultsOnce(db: Db): Promise<void> {
-  const { upsertedCount } = await db
-    .collection<{ _id: string; seededAt: Date }>('seedFlags')
-    .updateOne({ _id: SEED_FLAG }, { $setOnInsert: { seededAt: new Date() } }, { upsert: true });
-  if (upsertedCount === 0) return;
-  if ((await db.collection(COLLECTION).countDocuments({}, { limit: 1 })) > 0) return;
-  await db.collection(COLLECTION).insertMany(DEFAULT_TESTIMONIALS.map((t) => ({ ...t })));
+function seedDefaultsOnce(db: Db): Promise<void> {
+  return seedOnce(db, SEED_FLAG, COLLECTION, DEFAULT_TESTIMONIALS);
 }
 
 function toObjectId(id: string): ObjectId | null {

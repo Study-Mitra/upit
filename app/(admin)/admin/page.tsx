@@ -24,6 +24,7 @@ export default async function DashboardPage() {
     { label: 'Courses', value: counts.courses },
     { label: 'Pages', value: counts.pages },
     { label: 'Testimonials', value: counts.testimonials },
+    { label: 'FAQs', value: counts.faqs },
     { label: 'Leads', value: counts.leads },
   ];
 

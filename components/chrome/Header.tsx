@@ -46,10 +46,10 @@ export default function Header() {
                       {" "}
                       <li>
                         {" "}
-                        <a href="#">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Shop%20No.%205%2C%20Ground%20Floor%2C%20Building%20No.%208B%2C%20Cybercity%2C%20Gurugram%2C%20INDIA%2C%20122002" target="_blank" rel="noopener noreferrer">
                           {" "}
                           <i className="feather-map-pin"></i>
-                          {" Noida, Delhi "}
+                          {" Shop No. 5, Ground Floor, Building No. 8B, Cybercity, Gurugram, INDIA, 122002 "}
                         </a>
                         {" "}
                       </li>

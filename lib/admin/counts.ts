@@ -12,11 +12,12 @@ import { EDITABLE_PAGES_FILTER } from '@/lib/admin/locked-pages';
  */
 export async function getCounts(): Promise<NavCounts> {
   const db = await getDb();
-  const [colleges, courses, pages, leads] = await Promise.all([
+  const [colleges, courses, pages, testimonials, leads] = await Promise.all([
     db.collection('universities').countDocuments(),
     db.collection('courses').countDocuments(),
     db.collection('pages').countDocuments(EDITABLE_PAGES_FILTER),
+    db.collection('testimonials').countDocuments(),
     db.collection('leads').countDocuments(),
   ]);
-  return { colleges, courses, pages, leads };
+  return { colleges, courses, pages, testimonials, leads };
 }

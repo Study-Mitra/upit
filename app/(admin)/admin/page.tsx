@@ -23,6 +23,7 @@ export default async function DashboardPage() {
     { label: 'Colleges', value: counts.colleges },
     { label: 'Courses', value: counts.courses },
     { label: 'Pages', value: counts.pages },
+    { label: 'Testimonials', value: counts.testimonials },
     { label: 'Leads', value: counts.leads },
   ];
 

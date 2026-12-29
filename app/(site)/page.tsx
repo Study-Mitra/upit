@@ -1,4 +1,5 @@
 import HomeContent from '@/components/pages/HomeContent';
+import { getActiveTestimonials } from '@/lib/models/testimonials';
 
 /**
  * The imported title repeated the brand suffix twice. That was kept originally so
@@ -18,6 +19,7 @@ export const metadata = {
     'online learning, distance education, regular courses, mba online, btech, mca, ugc approved universities, upit college of education',
 };
 
-export default function HomePage() {
-  return <HomeContent />;
+export default async function HomePage() {
+  const testimonials = await getActiveTestimonials();
+  return <HomeContent testimonials={testimonials} />;
 }

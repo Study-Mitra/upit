@@ -15,6 +15,7 @@ export type NavCounts = {
   colleges: number;
   courses: number;
   pages: number;
+  testimonials: number;
   leads: number;
 };
 
@@ -22,6 +23,7 @@ const NAV: { key: keyof NavCounts; label: string; href: string }[] = [
   { key: 'colleges', label: 'Colleges', href: '/admin/colleges' },
   { key: 'courses', label: 'Courses', href: '/admin/courses' },
   { key: 'pages', label: 'Pages', href: '/admin/pages' },
+  { key: 'testimonials', label: 'Testimonials', href: '/admin/testimonials' },
   { key: 'leads', label: 'Leads', href: '/admin/leads' },
 ];
 

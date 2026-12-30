@@ -49,10 +49,9 @@ const JSONLD_ORGANIZATION = {
   },
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Shop No. 5, Ground Floor, Building No. 8B, Cybercity',
-    addressLocality: 'Gurugram',
-    addressRegion: 'Haryana',
-    postalCode: '122002',
+    streetAddress: 'Noida',
+    addressLocality: 'Delhi',
+    addressRegion: 'Delhi',
     addressCountry: 'IN',
   },
   sameAs: ['https://www.facebook.com/profile.php?id=61590632371785'],

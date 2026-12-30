@@ -190,7 +190,7 @@ export default function Footer() {
     {" "}
                     <span>Address:</span>
     {" "}
-                    <a href="https://www.google.com/maps/search/?api=1&query=Shop%20No.%205%2C%20Ground%20Floor%2C%20Building%20No.%208B%2C%20Cybercity%2C%20Gurugram%2C%20INDIA%2C%20122002" target="_blank" rel="noopener noreferrer">{" Shop No. 5, Ground Floor, Building No. 8B, Cybercity, Gurugram, INDIA, 122002 "}</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=UPIT+Education%2C+Noida%2C+Delhi" target="_blank" rel="noopener noreferrer">{" Noida, Delhi "}</a>
     {" "}
                   </li>
     {" "}
